@@ -13,4 +13,4 @@ Under the File menu, navigate to User Preferences and then select the Add-ons ta
 
 Make sure the checkbox next to them is checked and click "Save User Settings" at the bottom right.
 
-[[./art/addons.png]]
+[[https://github.com/jwill/android-avd-tools/blob/master/SVG2ShapeShifter/art/addons.PNG]]
