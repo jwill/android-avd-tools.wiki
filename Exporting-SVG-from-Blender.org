@@ -14,7 +14,7 @@ After you have your scene setup and animated, you'll need to export it for use w
 | Freestyle SVG Export > Fill Contours *CHECKED* |                                   |
 |                                                |                                   |
 
-| [[./art/render-tab.png]] | [[./art/render-layers-tab.png]]|
+| [[https://github.com/jwill/android-avd-tools/blob/master/SVG2ShapeShifter/art/render-tab.PNG]] | [[https://github.com/jwill/android-avd-tools/blob/master/SVG2ShapeShifter/art/render-layers-tab.PNG]]|
 
 
 ** Custom Settings
